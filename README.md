@@ -4,7 +4,7 @@
 
 > **Small bumps, big bounces.**
 
-[![Play Tiny Tarmac: Moon Base](play-the-game.svg)](https://trovster.github.io/tiny-tarmac-moon/)
+[![Play Tiny Tarmac: Moon Base](play-the-game.svg)](https://tiny-tarmac-moon.games.trovster.com/)
 <br>
 [Find out more](https://games.trovster.com/tiny-tarmac-moon/)
 
