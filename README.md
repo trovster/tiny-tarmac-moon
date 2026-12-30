@@ -8,7 +8,7 @@
 <br>
 [Find out more](https://games.trovster.com/tiny-tarmac/moon/)
 
-The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) has gone to the moon. There is no tarmac. There is hardly any gravity either, so every crest is a take-off and every landing is a slide.
+The truck from [Tiny Tarmac](https://games.trovster.com/tiny-tarmac/) has gone to the moon. There is no tarmac. There is hardly any gravity either, so every crest is a take-off and every landing is a slide.
 
 Follow the arrow: white means something to pick up, yellow means somewhere to take it. Stop in the yellow ring. There are three kinds of job.
 
