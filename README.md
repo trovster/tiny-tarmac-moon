@@ -6,7 +6,7 @@
 
 [![Play Tiny Tarmac: Moon Base](play-the-game.svg)](https://tiny-tarmac-moon.games.trovster.com/)
 <br>
-[Find out more](https://games.trovster.com/tiny-tarmac-moon/)
+[Find out more](https://games.trovster.com/tiny-tarmac/moon/)
 
 The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) has gone to the moon. There is no tarmac. There is hardly any gravity either, so every crest is a take-off and every landing is a slide.
 
