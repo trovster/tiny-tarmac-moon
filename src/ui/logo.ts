@@ -16,6 +16,8 @@ const truck = (load: string) => `
   </g>`
 /** The app icons: the loaded truck, about 250 × 196, from y = -20. */
 export const ICON = truck(ROCKS)
+/** The tagline, and again with a narrower outline: the wide one alone leaves see-through specks inside letters like o. */
+const outlined = (text: string) => text + text.replace('stroke-width="14"', 'stroke-width="7"')
 /** The title lockup: road-sign slabs, the truck, and a plate for the game's name, in the yellow of TINY. All but the truck's load and the words is the same on every Odd Job. */
 export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 620" role="img" aria-label="Tiny Tarmac: Moon Base">
   <g transform="rotate(-3 500 300)">
@@ -30,5 +32,5 @@ export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 620" role="img" a
     <g transform="translate(562 26)">${truck(ROCKS)}</g>
     <path fill="#ffbe3d" stroke="#26272d" stroke-width="10" stroke-linejoin="round" d="M196 416h610l-14 100H182z"/>
     <text x="494" y="497" text-anchor="middle" ${FONT} font-size="90" fill="#26272d" textLength="455" lengthAdjust="spacingAndGlyphs">MOON BASE</text>
-    <text x="494" y="578" text-anchor="middle" ${FONT} font-size="44" fill="#fff6e4" stroke="#26272d" stroke-width="14" stroke-linejoin="round" paint-order="stroke">Small bumps, big bounces.</text>
+    ${outlined(`<text x="494" y="578" text-anchor="middle" ${FONT} font-size="44" fill="#fff6e4" stroke="#26272d" stroke-width="14" stroke-linejoin="round" paint-order="stroke">Small bumps, big bounces.</text>`)}
   </g></svg>`
